@@ -4,7 +4,7 @@ Production deployment guide for the Compass Accounting ERP (Laravel 12, MySQL, P
 
 ## Prerequisites (server)
 
-- PHP 8.2+ with `pdo_mysql`, `mbstring`, `openssl`, `fileinfo`, `zip` extensions
+- PHP 8.2+ with `pdo_mysql`, `mbstring`, `openssl`, `fileinfo`, `zip`, `gd` extensions
 - Composer 2
 - Node 20+ / npm (optional — only if you build Vite assets; the app falls back to CDN assets when no build exists)
 - MySQL 8 / MariaDB 10.4+ with the existing `acc` database (imported legacy data) — or create it and run a fresh migrate
@@ -136,5 +136,6 @@ To roll back a release: `git checkout <previous-tag>` and repeat; DB migrations 
 ## Notes
 
 - No queue worker or cron scheduler is required (no queued jobs; sessions/cache use the database).
+- Excel report exports (`.xlsx`) use PhpSpreadsheet, which requires the `zip` and `gd` PHP extensions. On XAMPP/Windows, enable `extension=zip` and `extension=gd` in `php.ini`, then restart Apache.
 - `acc_test` / `acc_migtest` are development-only databases — never create them on production.
 - E2E tests (`e2e/`) target a running app and are run manually; they are not part of the deploy.
