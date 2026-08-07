@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Log;
+use App\Services\ExcelReportExporter;
 use App\Traits\ExportsCsv;
 
 class ArCompanyChargeController extends Controller
@@ -228,5 +229,87 @@ class ArCompanyChargeController extends Controller
         ], $csvRows);
 
         return $this->streamCsv($lines, ['Customer', 'Debit', 'Credit', 'Balance'], "ar_report_{$year}_{$month}.csv");
+    }
+
+    public function exportXlsx(Request $request)
+    {
+        $validated = $request->validate([
+            'month' => 'nullable|integer|min:1|max:12',
+            'year' => 'nullable|integer|min:2000|max:2100',
+        ]);
+
+        $month = (int) ($validated['month'] ?? now()->month);
+        $year = (int) ($validated['year'] ?? now()->year);
+
+        $routeName = request()->route()?->getName();
+
+        $mode = match ($routeName) {
+            'reports.ar-personal-accounts-xlsx' => 'personal',
+            'reports.collections-xlsx' => 'collections',
+            'reports.customer-ledger-xlsx' => 'ledger',
+            default => 'company',
+        };
+
+        $viewTitle = match ($mode) {
+            'personal' => 'AR - Personal Accounts',
+            'collections' => 'Collection Reports',
+            'ledger' => 'Customer Ledger',
+            default => 'AR - Company Charge',
+        };
+
+        $startDate = sprintf('%04d-%02d-01', $year, $month);
+        $endDate = date('Y-m-d', strtotime($startDate . ' +1 month'));
+
+        $rows = match ($mode) {
+            'collections' => $this->collectionsRows($startDate, $endDate),
+            'personal' => $this->customerRows($startDate, $endDate, true),
+            'ledger' => $this->ledgerRows(),
+            default => $this->customerRows($startDate, $endDate, false),
+        };
+
+        if ($mode === 'collections') {
+            $xlsxRows = [];
+            foreach ($rows as $r) {
+                $xlsxRows[] = [
+                    'type' => 'data',
+                    'cells' => [
+                        $r['ar_no'] ?? '',
+                        $r['receipt_date'] ?? '',
+                        $r['customer'] ?? '',
+                        (float) ($r['amount'] ?? 0),
+                        $r['status'] ?? '',
+                    ],
+                ];
+            }
+            $spec = [
+                'filename' => "collections_{$year}_{$month}.xlsx",
+                'title' => $viewTitle,
+                'period' => date('F Y', mktime(0, 0, 0, $month, 1, $year)),
+                'headers' => ['AR No', 'Date', 'Customer', 'Amount', 'Status'],
+                'rows' => $xlsxRows,
+            ];
+        } else {
+            $xlsxRows = [];
+            foreach ($rows as $r) {
+                $xlsxRows[] = [
+                    'type' => 'data',
+                    'cells' => [
+                        $r['name'] ?? '',
+                        (float) ($r['debit'] ?? 0),
+                        (float) ($r['credit'] ?? 0),
+                        (float) ($r['balance'] ?? 0),
+                    ],
+                ];
+            }
+            $spec = [
+                'filename' => "{$mode}_{$year}_{$month}.xlsx",
+                'title' => $viewTitle,
+                'period' => date('F Y', mktime(0, 0, 0, $month, 1, $year)),
+                'headers' => ['Customer', 'Debit', 'Credit', 'Balance'],
+                'rows' => $xlsxRows,
+            ];
+        }
+
+        return app(ExcelReportExporter::class)->download($spec);
     }
 }

@@ -476,6 +476,13 @@
         }
 
         /* Print stylesheet — clean report output */
+        .print-only {
+            display: none !important;
+        }
+        @page {
+            size: A4 landscape;
+            margin: 12mm;
+        }
         @media print {
             #header, footer, .xl\:flex nav, .xl\:hidden {
                 display: none !important;
@@ -483,6 +490,7 @@
             body {
                 background: white !important;
                 color: black !important;
+                font-size: 10pt !important;
             }
             #main-content {
                 border: none !important;
@@ -490,16 +498,87 @@
                 background: white !important;
                 padding: 0 !important;
                 border-radius: 0 !important;
+                width: 100% !important;
+                max-width: 100% !important;
+                margin: 0 !important;
             }
             .erp-shell::before {
                 display: none !important;
             }
+            .no-print {
+                display: none !important;
+            }
+            .print-only {
+                display: block !important;
+            }
+            .overflow-x-auto {
+                overflow: visible !important;
+            }
+            .report-print-header {
+                text-align: center;
+                margin-bottom: 14px;
+            }
+            .report-print-header .company {
+                font-size: 16pt;
+                font-weight: 800;
+                color: #0c4a6e;
+                letter-spacing: 0.02em;
+            }
+            .report-print-header .subtitle {
+                font-size: 10pt;
+                color: #334155;
+            }
+            .report-print-header .title {
+                font-size: 13pt;
+                font-weight: 700;
+                color: #0c4a6e;
+                margin-top: 2px;
+            }
+            .report-print-header .meta {
+                font-size: 8.5pt;
+                color: #475569;
+                margin-top: 4px;
+            }
+            .report-print-header .meta span + span::before {
+                content: "  ·  ";
+            }
             table {
                 border-collapse: collapse !important;
+                width: 100% !important;
             }
             table th, table td {
-                border: 1px solid #ccc !important;
-                padding: 4px 8px !important;
+                border: 1px solid #999 !important;
+                padding: 4px 6px !important;
+            }
+            thead {
+                display: table-header-group !important;
+            }
+            thead tr {
+                background: #0c4a6e !important;
+                color: white !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            thead th {
+                background: #0c4a6e !important;
+                color: white !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            tfoot tr {
+                background: #f0f9ff !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .print-section-row td {
+                background: #e0f2fe !important;
+                color: #0c4a6e !important;
+                font-weight: 700 !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            tr {
+                page-break-inside: avoid;
             }
             a[href]::after {
                 content: none !important;

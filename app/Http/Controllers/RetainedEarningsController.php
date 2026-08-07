@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Services\ExcelReportExporter;
 use App\Services\FinancialReportService;
 use Illuminate\Http\Request;
 use App\Traits\ExportsCsv;
@@ -44,5 +45,32 @@ class RetainedEarningsController extends Controller
         }
 
         return $this->streamCsv($rows, ['Account Name', 'Amount'], "retained_earnings_{$year}_{$month}.csv");
+    }
+
+    public function exportXlsx(Request $request, FinancialReportService $service)
+    {
+        $month = (int) ($request->input('month', now()->month));
+        $year = (int) ($request->input('year', now()->year));
+
+        $data = $service->generateRetainedEarnings($month, $year);
+
+        $rows = [];
+        foreach ($data['rows'] as $r) {
+            $rows[] = [
+                'type' => 'data',
+                'cells' => [
+                    $r['account_name'] ?? 'Retained Earnings',
+                    (float) ($r['amount'] ?? 0),
+                ],
+            ];
+        }
+
+        return app(ExcelReportExporter::class)->download([
+            'filename' => "retained_earnings_{$year}_{$month}.xlsx",
+            'title' => 'Retained Earnings Statement',
+            'period' => date('F Y', mktime(0, 0, 0, $month, 1, $year)),
+            'headers' => ['Account Name', 'Amount'],
+            'rows' => $rows,
+        ]);
     }
 }

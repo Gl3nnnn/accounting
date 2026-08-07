@@ -63,6 +63,31 @@ class Cluster5_ReportsTest extends TestCase
         '/reports/general-ledger/csv', // new endpoint added in this module
     ];
 
+    private const XLSX_URLS = [
+        '/reports/trial-balance/xlsx',
+        '/reports/income-statement/xlsx',
+        '/reports/balance-sheet/xlsx',
+        '/reports/general-ledger/xlsx',
+        '/reports/ar-company-charge/xlsx',
+        '/reports/ar-personal-accounts/xlsx',
+        '/reports/customer-ledger/xlsx',
+        '/reports/collections/xlsx',
+        '/reports/purchases/xlsx',
+        '/reports/accounts-payable/xlsx',
+        '/reports/inventory-summary/xlsx',
+        '/reports/inventory/xlsx',
+        '/reports/expense-summary/xlsx',
+        '/reports/ae-expenses/xlsx',
+        '/reports/transportation-expenses/xlsx',
+        '/reports/vat-relief/xlsx',
+        '/reports/summary-lists/xlsx',
+        '/reports/sales-refunds-summary/xlsx',
+        '/reports/disbursement-journal/xlsx',
+        '/reports/custom-writer/xlsx',
+        '/reports/retained-earnings/xlsx',
+        '/reports/cash-flow/xlsx',
+    ];
+
     protected function setUp(): void
     {
         parent::setUp();
@@ -131,6 +156,35 @@ class Cluster5_ReportsTest extends TestCase
     {
         foreach (self::REPORT_URLS as $url) {
             $this->get($url)->assertRedirect(route('login'));
+        }
+    }
+
+    public function test_all_xlsx_endpoints_stream_formatted_workbook(): void
+    {
+        $this->actingAs($this->admin);
+
+        foreach (self::XLSX_URLS as $url) {
+            $response = $this->get($this->periodUrl($url));
+            $this->assertTrue(
+                $response->getStatusCode() === 200,
+                "XLSX endpoint [{$url}] returned status {$response->getStatusCode()}"
+            );
+            $this->assertStringContainsString(
+                'spreadsheetml',
+                $response->headers->get('Content-Type') ?? '',
+                "XLSX endpoint [{$url}] did not return an xlsx content type"
+            );
+            $this->assertStringContainsString(
+                'attachment',
+                $response->headers->get('Content-Disposition') ?? '',
+                "XLSX endpoint [{$url}] did not stream as an attachment"
+            );
+            $body = $response->streamedContent();
+            $this->assertStringStartsWith(
+                'PK',
+                $body,
+                "XLSX endpoint [{$url}] did not return a valid zip/xlsx stream"
+            );
         }
     }
 

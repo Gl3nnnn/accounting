@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
+use App\Services\ExcelReportExporter;
 
 class LegacyReportController extends Controller
 {
@@ -110,6 +111,73 @@ class LegacyReportController extends Controller
             'summaries' => $this->tableSummaries($config['tables'] ?? []),
             'rows' => $rows,
             'columns' => $config['columns'] ?? null,
+        ]);
+    }
+
+    public function export(Request $request, string $report)
+    {
+        abort_unless(isset(self::REPORTS[$report]), 404);
+
+        $validated = $request->validate([
+            'month' => 'nullable|integer|min:1|max:12',
+            'year' => 'nullable|integer|min:2000|max:2100',
+        ]);
+
+        $month = (int) ($validated['month'] ?? now()->month);
+        $year = (int) ($validated['year'] ?? now()->year);
+        $config = self::REPORTS[$report];
+
+        $startDate = sprintf('%04d-%02d-01', $year, $month);
+        $endDate = date('Y-m-d', strtotime($startDate . ' +1 month'));
+
+        $rows = match ($config['source']) {
+            'purchases' => $this->purchasesRows($startDate, $endDate),
+            'payable' => $this->payableRows($startDate, $endDate),
+            'inventory' => $this->inventoryRows(!empty($config['detail'])),
+            'expenses' => $this->expenseRows($config['account_keywords'] ?? [], $startDate, $endDate),
+            'vat' => $this->vatRows($startDate, $endDate),
+            'summary' => $this->summaryRows(),
+            'sales_refunds' => $this->salesRefundsRows($startDate, $endDate),
+            'disbursement' => $this->disbursementRows($startDate, $endDate),
+            'custom' => $this->customReportRows(),
+            default => [],
+        };
+
+        $xlsxRows = [];
+        $currentSection = null;
+        $grandDebit = 0.0;
+        $grandCredit = 0.0;
+        $grandBalance = 0.0;
+
+        foreach ($rows as $r) {
+            $group = (string) ($r['group'] ?? '');
+            if ($group !== '' && $group !== $currentSection) {
+                $xlsxRows[] = ['type' => 'section', 'cells' => [$group]];
+                $currentSection = $group;
+            }
+            $debit = (float) ($r['debit'] ?? 0);
+            $credit = (float) ($r['credit'] ?? 0);
+            $balance = (float) ($r['balance'] ?? 0);
+            $xlsxRows[] = [
+                'type' => 'data',
+                'cells' => [(string) ($r['account_name'] ?? ''), $debit, $credit, $balance],
+            ];
+            $grandDebit += $debit;
+            $grandCredit += $credit;
+            $grandBalance += $balance;
+        }
+
+        $xlsxRows[] = [
+            'type' => 'total',
+            'cells' => ['TOTALS', $grandDebit, $grandCredit, $grandBalance],
+        ];
+
+        return app(ExcelReportExporter::class)->download([
+            'filename' => "{$report}_{$year}_{$month}.xlsx",
+            'title' => $config['title'],
+            'period' => date('F Y', mktime(0, 0, 0, $month, 1, $year)),
+            'headers' => ['Description', 'Debit', 'Credit', 'Balance'],
+            'rows' => $xlsxRows,
         ]);
     }
 

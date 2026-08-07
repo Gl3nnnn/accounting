@@ -2,13 +2,14 @@
 
 @section('content')
 <div class="space-y-6">
+    <div class="no-print">
     <x-page-header
         title="General Ledger"
         description="Inspect posted journal entries for the selected month and account."
         :breadcrumbs="[['label' => 'Reports', 'href' => route('reports.index')], ['label' => 'General Ledger', 'href' => '#']]"
     >
         <div class="flex items-center gap-2">
-            <a href="{{ route('reports.general-ledger.csv', ['month' => $period['month'], 'year' => $period['year'], 'account_id' => $account_id ?? '']) }}" class="inline-flex items-center justify-center rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-2.5 text-sm font-semibold text-emerald-700 shadow-sm transition hover:border-emerald-300 hover:bg-emerald-100">Export CSV</a>
+            <a href="{{ route('reports.general-ledger.xlsx', ['month' => $period['month'], 'year' => $period['year'], 'account_id' => $account_id ?? '']) }}" class="inline-flex items-center justify-center rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-2.5 text-sm font-semibold text-emerald-700 shadow-sm transition hover:border-emerald-300 hover:bg-emerald-100">Export Excel (.xlsx)</a>
             <button type="button" onclick="window.print()" class="inline-flex items-center justify-center rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 shadow-sm transition hover:border-slate-300 hover:bg-slate-50">Print</button>
             <a href="{{ route('reports.index') }}" class="inline-flex items-center justify-center rounded-xl border border-sky-200 bg-white px-4 py-2.5 text-sm font-semibold text-sky-700 shadow-sm transition hover:border-sky-300 hover:bg-sky-50">Back to Reports</a>
         </div>
@@ -38,6 +39,12 @@
             </div>
         </form>
     </x-panel-card>
+    </div>
+
+    @include('reports.partials.print_header', [
+        'title' => 'General Ledger',
+        'periodLabel' => date('F Y', mktime(0, 0, 0, $period['month'], 1, $period['year'])),
+    ])
 
     <x-panel-card title="Ledger results" description="Posted entries grouped by account." class="overflow-hidden p-0" padding="p-0">
         @if(!empty($result) && is_array($result) && count($result))

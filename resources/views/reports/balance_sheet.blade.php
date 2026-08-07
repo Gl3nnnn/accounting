@@ -2,13 +2,14 @@
 
 @section('content')
 <div class="space-y-6">
+    <div class="no-print">
     <x-page-header
         title="Balance Sheet"
         description="Review statement balances for the selected accounting period."
         :breadcrumbs="[['label' => 'Reports', 'href' => route('reports.index')], ['label' => 'Balance Sheet', 'href' => '#']]"
     >
         <div class="flex items-center gap-2">
-            <a href="{{ route('reports.balance-sheet.csv', ['month' => $period['month'], 'year' => $period['year']]) }}" class="inline-flex items-center justify-center rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-2.5 text-sm font-semibold text-emerald-700 shadow-sm transition hover:border-emerald-300 hover:bg-emerald-100">Export CSV</a>
+            <a href="{{ route('reports.balance-sheet.xlsx', ['month' => $period['month'], 'year' => $period['year']]) }}" class="inline-flex items-center justify-center rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-2.5 text-sm font-semibold text-emerald-700 shadow-sm transition hover:border-emerald-300 hover:bg-emerald-100">Export Excel (.xlsx)</a>
             <button type="button" onclick="window.print()" class="inline-flex items-center justify-center rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 shadow-sm transition hover:border-slate-300 hover:bg-slate-50">Print</button>
             <a href="{{ route('reports.index') }}" class="inline-flex items-center justify-center rounded-xl border border-sky-200 bg-white px-4 py-2.5 text-sm font-semibold text-sky-700 shadow-sm transition hover:border-sky-300 hover:bg-sky-50">Back to Reports</a>
         </div>
@@ -27,6 +28,12 @@
             <button class="inline-flex items-center justify-center rounded-xl bg-sky-950 px-4 py-2.5 text-sm font-semibold text-white shadow-lg shadow-sky-950/20 transition hover:bg-sky-800">Generate</button>
         </form>
     </x-panel-card>
+    </div>
+
+    @include('reports.partials.print_header', [
+        'title' => 'Balance Sheet',
+        'periodLabel' => date('F Y', mktime(0, 0, 0, $period['month'], 1, $period['year'])),
+    ])
 
     <x-panel-card title="Statement output" description="Current month balances by section." class="overflow-hidden p-0" padding="p-0">
         @if((!empty($assets) || !empty($liabilities) || !empty($equity)) && (count($assets ?? []) || count($liabilities ?? []) || count($equity ?? [])))
@@ -39,7 +46,7 @@
                         </tr>
                     </thead>
                     <tbody class="divide-y divide-sky-100 text-sm text-slate-700">
-                        <tr class="bg-sky-50/70">
+                        <tr class="print-section-row bg-sky-50/70">
                             <td colspan="2" class="px-4 py-2 font-bold text-emerald-700">ASSETS</td>
                         </tr>
                         @foreach($assets ?? [] as $a)
@@ -52,7 +59,7 @@
                             <td class="px-4 py-3 text-emerald-700">Total Assets</td>
                             <td class="px-4 py-3 text-right text-emerald-700">{{ number_format((float)($total_assets ?? 0), 2) }}</td>
                         </tr>
-                        <tr class="bg-sky-50/70">
+                        <tr class="print-section-row bg-sky-50/70">
                             <td colspan="2" class="px-4 py-2 font-bold text-rose-700">LIABILITIES</td>
                         </tr>
                         @foreach($liabilities ?? [] as $l)
@@ -65,7 +72,7 @@
                             <td class="px-4 py-3 text-rose-700">Total Liabilities</td>
                             <td class="px-4 py-3 text-right text-rose-700">{{ number_format((float)($total_liabilities ?? 0), 2) }}</td>
                         </tr>
-                        <tr class="bg-sky-50/70">
+                        <tr class="print-section-row bg-sky-50/70">
                             <td colspan="2" class="px-4 py-2 font-bold text-sky-700">EQUITY</td>
                         </tr>
                         @foreach($equity ?? [] as $e)

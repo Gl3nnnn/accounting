@@ -2,16 +2,23 @@
 
 @section('content')
 <div class="space-y-6">
+    <div class="no-print">
     <div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <div>
             <h1 class="text-2xl font-bold text-slate-100">{{ $viewTitle ?? 'AR Company Charge' }}</h1>
             <p class="text-sm text-slate-400">Month: {{ $period['month'] ?? '-' }} | Year: {{ $period['year'] ?? '-' }}</p>
         </div>
         <div class="flex items-center gap-2">
-            @if($mode === 'company')
-                <a href="{{ route('reports.ar-company-charge.csv', ['month' => $period['month'], 'year' => $period['year']]) }}"
-                   class="rounded-lg bg-emerald-600 px-4 py-2 text-sm font-semibold text-white hover:bg-emerald-500">Export CSV</a>
-            @endif
+            @php
+                $exportRoute = match ($mode) {
+                    'personal' => route('reports.ar-personal-accounts-xlsx', ['month' => $period['month'], 'year' => $period['year']]),
+                    'collections' => route('reports.collections-xlsx', ['month' => $period['month'], 'year' => $period['year']]),
+                    'ledger' => route('reports.customer-ledger-xlsx', ['month' => $period['month'], 'year' => $period['year']]),
+                    default => route('reports.ar-company-charge-xlsx', ['month' => $period['month'], 'year' => $period['year']]),
+                };
+            @endphp
+            <a href="{{ $exportRoute }}"
+               class="rounded-lg bg-emerald-600 px-4 py-2 text-sm font-semibold text-white hover:bg-emerald-500">Export Excel (.xlsx)</a>
             <button type="button" onclick="window.print()" class="rounded-lg bg-slate-700 px-4 py-2 text-sm font-semibold text-slate-100 hover:bg-slate-600">Print</button>
             <a href="{{ route('reports.index') }}" class="rounded-lg bg-slate-800 px-4 py-2 text-sm font-semibold text-slate-100 hover:bg-slate-700">Back to Reports</a>
         </div>
@@ -33,7 +40,15 @@
                 </div>
             </form>
         </div>
+    </div>
+    </div>
 
+    @include('reports.partials.print_header', [
+        'title' => $viewTitle ?? 'AR Company Charge',
+        'periodLabel' => date('F Y', mktime(0, 0, 0, $period['month'], 1, $period['year'])),
+    ])
+
+    <div class="overflow-hidden rounded-xl border border-slate-800 bg-slate-950/60">
         <div class="p-4">
             @if(!empty($rows) && count($rows))
                 <div class="overflow-x-auto">

@@ -2,13 +2,14 @@
 
 @section('content')
 <div class="space-y-6">
+    <div class="no-print">
     <x-page-header
         title="Retained Earnings"
         description="Net income rolled into retained earnings for {{ $period['month'] }}/{{ $period['year'] }}."
         :breadcrumbs="[['label' => 'Reports', 'href' => route('reports.index')], ['label' => 'Statement of Retained Earnings', 'href' => '#']]"
     >
         <div class="flex items-center gap-2">
-            <a href="{{ route('reports.retained-earnings.csv', ['month' => $period['month'], 'year' => $period['year']]) }}" class="inline-flex items-center justify-center rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-2.5 text-sm font-semibold text-emerald-700 shadow-sm transition hover:border-emerald-300 hover:bg-emerald-100">Export CSV</a>
+            <a href="{{ route('reports.retained-earnings.xlsx', ['month' => $period['month'], 'year' => $period['year']]) }}" class="inline-flex items-center justify-center rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-2.5 text-sm font-semibold text-emerald-700 shadow-sm transition hover:border-emerald-300 hover:bg-emerald-100">Export Excel (.xlsx)</a>
             <button type="button" onclick="window.print()" class="inline-flex items-center justify-center rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 shadow-sm transition hover:border-slate-300 hover:bg-slate-50">Print</button>
             <a href="{{ route('reports.index') }}" class="inline-flex items-center justify-center rounded-xl border border-sky-200 bg-white px-4 py-2.5 text-sm font-semibold text-sky-700 shadow-sm transition hover:border-sky-300 hover:bg-sky-50">Back to Reports</a>
         </div>
@@ -29,6 +30,12 @@
             </div>
         </form>
     </x-panel-card>
+    </div>
+
+    @include('reports.partials.print_header', [
+        'title' => 'Statement of Retained Earnings',
+        'periodLabel' => date('F Y', mktime(0, 0, 0, $period['month'], 1, $period['year'])),
+    ])
 
     <x-panel-card title="Statement output" description="The retained earnings result for the selected period." class="overflow-hidden p-0" padding="p-0">
         @if(!empty($retained_earnings_rows) && is_array($retained_earnings_rows) && count($retained_earnings_rows))

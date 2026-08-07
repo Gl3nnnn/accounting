@@ -161,39 +161,61 @@ Route::middleware(['auth'])->group(function () {
         // If you have legacy catch-all redirects, add them AFTER these routes.
         Route::get('/reports', [FinancialReportController::class, 'index'])->name('reports.index');
         Route::get('/reports/trial-balance/csv', [FinancialReportController::class, 'exportTrialBalanceCsv'])->name('reports.trial-balance.csv');
+        Route::get('/reports/trial-balance/xlsx', [FinancialReportController::class, 'exportTrialBalanceXlsx'])->name('reports.trial-balance.xlsx');
         Route::get('/reports/trial-balance', [FinancialReportController::class, 'trialBalance'])->name('reports.trial-balance');
         Route::get('/reports/income-statement/csv', [FinancialReportController::class, 'exportIncomeStatementCsv'])->name('reports.income-statement.csv');
+        Route::get('/reports/income-statement/xlsx', [FinancialReportController::class, 'exportIncomeStatementXlsx'])->name('reports.income-statement.xlsx');
         Route::get('/reports/income-statement', [FinancialReportController::class, 'incomeStatement'])->name('reports.income-statement');
         Route::get('/reports/balance-sheet/csv', [FinancialReportController::class, 'exportBalanceSheetCsv'])->name('reports.balance-sheet.csv');
+        Route::get('/reports/balance-sheet/xlsx', [FinancialReportController::class, 'exportBalanceSheetXlsx'])->name('reports.balance-sheet.xlsx');
         Route::get('/reports/balance-sheet', [FinancialReportController::class, 'balanceSheet'])->name('reports.balance-sheet');
         Route::get('/reports/general-ledger', [FinancialReportController::class, 'generalLedger'])->name('reports.general-ledger');
 Route::get('/reports/general-ledger/csv', [FinancialReportController::class, 'exportGeneralLedgerCsv'])->name('reports.general-ledger.csv');
+Route::get('/reports/general-ledger/xlsx', [FinancialReportController::class, 'exportGeneralLedgerXlsx'])->name('reports.general-ledger.xlsx');
 
         // AR Reports
         Route::get('/reports/ar-company-charge/csv', [ArCompanyChargeController::class, 'exportCsv'])->name('reports.ar-company-charge.csv');
+        Route::get('/reports/ar-company-charge/xlsx', [ArCompanyChargeController::class, 'exportXlsx'])->name('reports.ar-company-charge-xlsx');
         Route::get('/reports/ar-company-charge', [ArCompanyChargeController::class, 'index'])->name('reports.ar-company-charge');
         // Legacy menu item uses this route name/path; implement it as the same view for now.
         Route::get('/reports/ar-personal-accounts', [ArCompanyChargeController::class, 'index'])->name('reports.ar-personal-accounts');
+        Route::get('/reports/ar-personal-accounts/xlsx', [ArCompanyChargeController::class, 'exportXlsx'])->name('reports.ar-personal-accounts-xlsx');
 
         Route::get('/reports/customer-ledger', [ArCompanyChargeController::class, 'index'])->name('reports.customer-ledger');
+        Route::get('/reports/customer-ledger/xlsx', [ArCompanyChargeController::class, 'exportXlsx'])->name('reports.customer-ledger-xlsx');
         Route::get('/reports/collections', [ArCompanyChargeController::class, 'index'])->name('reports.collections');
+        Route::get('/reports/collections/xlsx', [ArCompanyChargeController::class, 'exportXlsx'])->name('reports.collections-xlsx');
         Route::get('/reports/purchases', [LegacyReportController::class, 'show'])->defaults('report', 'purchases')->name('reports.purchases');
+        Route::get('/reports/purchases/xlsx', [LegacyReportController::class, 'export'])->defaults('report', 'purchases')->name('reports.purchases-xlsx');
         Route::get('/reports/accounts-payable', [LegacyReportController::class, 'show'])->defaults('report', 'accounts-payable')->name('reports.accounts-payable');
+        Route::get('/reports/accounts-payable/xlsx', [LegacyReportController::class, 'export'])->defaults('report', 'accounts-payable')->name('reports.accounts-payable-xlsx');
         Route::get('/reports/inventory-summary', [LegacyReportController::class, 'show'])->defaults('report', 'inventory-summary')->name('reports.inventory-summary');
+        Route::get('/reports/inventory-summary/xlsx', [LegacyReportController::class, 'export'])->defaults('report', 'inventory-summary')->name('reports.inventory-summary-xlsx');
         Route::get('/reports/inventory', [LegacyReportController::class, 'show'])->defaults('report', 'inventory')->name('reports.inventory');
+        Route::get('/reports/inventory/xlsx', [LegacyReportController::class, 'export'])->defaults('report', 'inventory')->name('reports.inventory-xlsx');
         Route::get('/reports/expense-summary', [LegacyReportController::class, 'show'])->defaults('report', 'expense-summary')->name('reports.expense-summary');
+        Route::get('/reports/expense-summary/xlsx', [LegacyReportController::class, 'export'])->defaults('report', 'expense-summary')->name('reports.expense-summary-xlsx');
         Route::get('/reports/ae-expenses', [LegacyReportController::class, 'show'])->defaults('report', 'ae-expenses')->name('reports.ae-expenses');
+        Route::get('/reports/ae-expenses/xlsx', [LegacyReportController::class, 'export'])->defaults('report', 'ae-expenses')->name('reports.ae-expenses-xlsx');
         Route::get('/reports/transportation-expenses', [LegacyReportController::class, 'show'])->defaults('report', 'transportation-expenses')->name('reports.transportation-expenses');
+        Route::get('/reports/transportation-expenses/xlsx', [LegacyReportController::class, 'export'])->defaults('report', 'transportation-expenses')->name('reports.transportation-expenses-xlsx');
         Route::get('/reports/vat-relief', [LegacyReportController::class, 'show'])->defaults('report', 'vat-relief')->name('reports.vat-relief');
+        Route::get('/reports/vat-relief/xlsx', [LegacyReportController::class, 'export'])->defaults('report', 'vat-relief')->name('reports.vat-relief-xlsx');
         Route::get('/reports/summary-lists', [LegacyReportController::class, 'show'])->defaults('report', 'summary-lists')->name('reports.summary-lists');
+        Route::get('/reports/summary-lists/xlsx', [LegacyReportController::class, 'export'])->defaults('report', 'summary-lists')->name('reports.summary-lists-xlsx');
         Route::get('/reports/sales-refunds-summary', [LegacyReportController::class, 'show'])->defaults('report', 'sales-refunds-summary')->name('reports.sales-refunds-summary');
+        Route::get('/reports/sales-refunds-summary/xlsx', [LegacyReportController::class, 'export'])->defaults('report', 'sales-refunds-summary')->name('reports.sales-refunds-summary-xlsx');
         Route::get('/reports/disbursement-journal', [LegacyReportController::class, 'show'])->defaults('report', 'disbursement-journal')->name('reports.disbursement-journal');
+        Route::get('/reports/disbursement-journal/xlsx', [LegacyReportController::class, 'export'])->defaults('report', 'disbursement-journal')->name('reports.disbursement-journal-xlsx');
         Route::get('/reports/custom-writer', [LegacyReportController::class, 'show'])->defaults('report', 'custom-writer')->name('reports.custom-writer');
+        Route::get('/reports/custom-writer/xlsx', [LegacyReportController::class, 'export'])->defaults('report', 'custom-writer')->name('reports.custom-writer-xlsx');
 
         Route::get('/reports/retained-earnings/csv', [RetainedEarningsController::class, 'exportCsv'])->name('reports.retained-earnings.csv');
+        Route::get('/reports/retained-earnings/xlsx', [RetainedEarningsController::class, 'exportXlsx'])->name('reports.retained-earnings.xlsx');
         Route::get('/reports/retained-earnings', [RetainedEarningsController::class, 'index'])->name('reports.retained-earnings');
 
         Route::get('/reports/cash-flow/csv', [CashFlowController::class, 'exportCsv'])->name('reports.cash-flow.csv');
+        Route::get('/reports/cash-flow/xlsx', [CashFlowController::class, 'exportXlsx'])->name('reports.cash-flow.xlsx');
         Route::get('/reports/cash-flow', [CashFlowController::class, 'index'])->name('reports.cash-flow');
     });
 
