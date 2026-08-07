@@ -1,0 +1,36 @@
+@extends('layouts.default')
+
+@section('content')
+<div class="space-y-6">
+    @unless (request()->boolean('modal'))
+    <x-page-header title="New Payment Item" description="Create a new payment item for document and workflow classification.">
+        <a href="{{ route('payment-items.index') }}" class="inline-flex items-center gap-2 rounded-xl border border-sky-200 bg-white px-3.5 py-2 text-sm font-semibold text-sky-700 shadow-sm transition hover:border-sky-300 hover:bg-sky-50">← Back</a>
+    </x-page-header>
+    @endunless
+
+    @if ($errors->any())
+        <div class="rounded-2xl border border-rose-200 bg-rose-50 p-4 text-sm text-rose-700">
+            <div class="font-semibold">Please fix the following:</div>
+            <ul class="mt-2 list-disc space-y-1 pl-5">
+                @foreach ($errors->all() as $error)
+                    <li>{{ $error }}</li>
+                @endforeach
+            </ul>
+        </div>
+    @endif
+
+    <form method="POST" action="{{ route('payment-items.store') }}" class="space-y-6">
+        @csrf
+
+        <x-form-section title="Payment item details" description="Enter the payment item description and status.">
+            <x-form-field label="Description" name="desc_payment_item" :required="true" :value="old('desc_payment_item')" />
+            <x-form-field label="Active" name="active" type="checkbox" :checked="true" />
+
+            <div class="flex flex-wrap gap-3 pt-2">
+                <button type="submit" class="inline-flex items-center justify-center rounded-xl bg-sky-950 px-4 py-2.5 text-sm font-semibold text-white shadow-lg shadow-sky-950/20 transition hover:bg-sky-800">Create Payment Item</button>
+                <a href="{{ route('payment-items.index') }}" class="inline-flex items-center justify-center rounded-xl border border-sky-200 bg-white px-4 py-2.5 text-sm font-semibold text-sky-700 shadow-sm transition hover:border-sky-300 hover:bg-sky-50">Cancel</a>
+            </div>
+        </x-form-section>
+    </form>
+</div>
+@endsection

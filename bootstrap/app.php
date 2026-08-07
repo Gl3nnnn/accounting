@@ -11,7 +11,15 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
-        //
+        // Global security headers on all web responses
+        $middleware->web(append: [
+            \App\Http\Middleware\SecurityHeaders::class,
+        ]);
+
+        $middleware->alias([
+            'legacy.permission' => \App\Http\Middleware\LegacyPermission::class,
+            'login.throttle'    => \App\Http\Middleware\LoginThrottle::class,
+        ]);
     })
     ->withExceptions(function (Exceptions $exceptions): void {
         //

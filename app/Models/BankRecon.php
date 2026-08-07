@@ -2,11 +2,18 @@
 
 namespace App\Models;
 
+use App\Traits\HasUuid;
 use Illuminate\Database\Eloquent\Model;
 
 class BankRecon extends Model
 {
+    use HasUuid;
+
     protected $table = 'bank_recon';
+    protected $primaryKey = 'id';
+    public $incrementing = false;
+    protected $keyType = 'string';
+    public $timestamps = false;
 
     protected $fillable = [
         'date_stmnt',

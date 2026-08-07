@@ -1,0 +1,242 @@
+[
+  {
+    "name": "/customers renders clean",
+    "pass": true,
+    "detail": "HTTP 200"
+  },
+  {
+    "name": "/suppliers renders clean",
+    "pass": true,
+    "detail": "HTTP 200"
+  },
+  {
+    "name": "/items renders clean",
+    "pass": true,
+    "detail": "HTTP 200"
+  },
+  {
+    "name": "/fixed-assets renders clean",
+    "pass": true,
+    "detail": "HTTP 200"
+  },
+  {
+    "name": "/fixed-asset-locations renders clean",
+    "pass": true,
+    "detail": "HTTP 200"
+  },
+  {
+    "name": "/transportation-vehicles renders clean",
+    "pass": true,
+    "detail": "HTTP 200"
+  },
+  {
+    "name": "/employees renders clean",
+    "pass": true,
+    "detail": "HTTP 200"
+  },
+  {
+    "name": "/positions renders clean",
+    "pass": true,
+    "detail": "HTTP 200"
+  },
+  {
+    "name": "/departments renders clean",
+    "pass": true,
+    "detail": "HTTP 200"
+  },
+  {
+    "name": "/courses renders clean",
+    "pass": true,
+    "detail": "HTTP 200"
+  },
+  {
+    "name": "/course-categories renders clean",
+    "pass": true,
+    "detail": "HTTP 200"
+  },
+  {
+    "name": "/accounting-course-categories renders clean",
+    "pass": true,
+    "detail": "HTTP 200"
+  },
+  {
+    "name": "/training-materials renders clean",
+    "pass": true,
+    "detail": "HTTP 200"
+  },
+  {
+    "name": "/books renders clean",
+    "pass": true,
+    "detail": "HTTP 200"
+  },
+  {
+    "name": "/cost-centers renders clean",
+    "pass": true,
+    "detail": "HTTP 200"
+  },
+  {
+    "name": "/expense-items renders clean",
+    "pass": true,
+    "detail": "HTTP 200"
+  },
+  {
+    "name": "/payment-items renders clean",
+    "pass": true,
+    "detail": "HTTP 200"
+  },
+  {
+    "name": "/customer-tax-types renders clean",
+    "pass": true,
+    "detail": "HTTP 200"
+  },
+  {
+    "name": "/supplier-tax-types renders clean",
+    "pass": true,
+    "detail": "HTTP 200"
+  },
+  {
+    "name": "/gl-expense-categories renders clean",
+    "pass": true,
+    "detail": "HTTP 200"
+  },
+  {
+    "name": "/docs-setup renders clean",
+    "pass": true,
+    "detail": "HTTP 200"
+  },
+  {
+    "name": "/rates renders clean",
+    "pass": true,
+    "detail": "HTTP 200"
+  },
+  {
+    "name": "/gl-accounts renders clean",
+    "pass": true,
+    "detail": "HTTP 200"
+  },
+  {
+    "name": "/bank-accounts renders clean",
+    "pass": true,
+    "detail": "HTTP 200"
+  },
+  {
+    "name": "/bank-recon renders clean",
+    "pass": true,
+    "detail": "HTTP 200"
+  },
+  {
+    "name": "items/search filters results",
+    "pass": true,
+    "detail": "19 rows for \"Battery\""
+  },
+  {
+    "name": "items/{id} details page renders",
+    "pass": true,
+    "detail": "HTTP 200"
+  },
+  {
+    "name": "items index has no errors",
+    "pass": true,
+    "detail": "errors=0"
+  },
+  {
+    "name": "customer create",
+    "pass": true,
+    "detail": "POST /customers → 302"
+  },
+  {
+    "name": "customer searchable by code",
+    "pass": true,
+    "detail": "id=d84f7d32-d4d3-47c2-b470-533dd249fab9"
+  },
+  {
+    "name": "customer edit page renders",
+    "pass": true,
+    "detail": "HTTP 200"
+  },
+  {
+    "name": "customer delete",
+    "pass": true,
+    "detail": "DELETE /customers/d84f7d32-d4d3-47c2-b470-533dd249fab9 → 302"
+  },
+  {
+    "name": "customer form has no page errors",
+    "pass": true,
+    "detail": "errors=0"
+  },
+  {
+    "name": "book create",
+    "pass": true,
+    "detail": "POST /books → 302"
+  },
+  {
+    "name": "book searchable by title",
+    "pass": true,
+    "detail": "id=c3e75d44-7d8d-4ed0-ab62-a15ab94083ca"
+  },
+  {
+    "name": "book copy create",
+    "pass": true,
+    "detail": "POST /books/c3e75d44-7d8d-4ed0-ab62-a15ab94083ca/copies → 302"
+  },
+  {
+    "name": "book show lists copies",
+    "pass": true,
+    "detail": "HTTP 200, copy rows=1"
+  },
+  {
+    "name": "book show renders copy delete button",
+    "pass": true,
+    "detail": "delete buttons=1"
+  },
+  {
+    "name": "copy id resolved from delete form",
+    "pass": true,
+    "detail": "copyId=1aa921c8-06ac-428c-977d-7553ff2c8449"
+  },
+  {
+    "name": "book delete BLOCKED while copies exist",
+    "pass": true,
+    "detail": "DELETE → 302, book still shown"
+  },
+  {
+    "name": "book copy delete via API",
+    "pass": true,
+    "detail": "DELETE /books/copies/1aa921c8-06ac-428c-977d-7553ff2c8449 → 302"
+  },
+  {
+    "name": "book delete succeeds after copy removed",
+    "pass": true,
+    "detail": "DELETE → 302"
+  },
+  {
+    "name": "book flow has no console errors",
+    "pass": true,
+    "detail": "errors=0"
+  },
+  {
+    "name": "fixed asset create",
+    "pass": true,
+    "detail": "POST /fixed-assets → 302"
+  },
+  {
+    "name": "fixed asset searchable by code",
+    "pass": true,
+    "detail": "id=e624b447-cacc-4aa0-b508-5b75e53ba7bb"
+  },
+  {
+    "name": "fixed asset edit page renders new columns",
+    "pass": true,
+    "detail": "HTTP 200"
+  },
+  {
+    "name": "fixed asset delete",
+    "pass": true,
+    "detail": "DELETE /fixed-assets/e624b447-cacc-4aa0-b508-5b75e53ba7bb → 302"
+  },
+  {
+    "name": "fixed asset flow has no console errors",
+    "pass": true,
+    "detail": "errors=0"
+  }
+]

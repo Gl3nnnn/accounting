@@ -22,3 +22,10 @@
 Homestead.json
 Homestead.yaml
 Thumbs.db
+.blackboxcli/
+/e2e/node_modules
+/report
+/public/uploads/*
+/db/iloilo1.sql
+/db/rates_data.sql
+/database/database.sqlite

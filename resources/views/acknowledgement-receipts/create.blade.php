@@ -1,0 +1,27 @@
+@extends('layouts.default')
+
+@section('content')
+<div class="space-y-6">
+    <x-page-header title="New Acknowledgement Receipt" description="Create a supplier acknowledgement and VAT receipt." />
+
+    @if($errors->any())
+        <div class="rounded-2xl border border-rose-200 bg-rose-50 p-4 text-sm text-rose-700">
+            <div class="font-semibold">Please fix the following:</div>
+            <ul class="mt-2 list-disc space-y-1 pl-5">
+                @foreach($errors->all() as $error)
+                    <li>{{ $error }}</li>
+                @endforeach
+            </ul>
+        </div>
+    @endif
+
+    <form method="POST" action="{{ route('acknowledgement-receipts.store') }}" class="space-y-6">
+        @csrf
+        <x-form-section title="Receipt details" description="Supplier acknowledgement receipt information.">
+            @include('acknowledgement-receipts._form')
+        </x-form-section>
+    </form>
+</div>
+
+<script src="{{ asset('js/searchable-select.js') }}?v=20260805-2"></script>
+@endsection

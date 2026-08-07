@@ -30,6 +30,19 @@ return [
 
     /*
     |--------------------------------------------------------------------------
+    | Legacy Plaintext Password Fallback
+    |--------------------------------------------------------------------------
+    |
+    | During migration from the legacy system, users authenticate against a
+    | plaintext `login_pass` column. Once `php artisan auth:hash-legacy-passwords`
+    | has run for all users, set this to false to disable the fallback entirely.
+    |
+    */
+
+    'legacy_plaintext_fallback' => env('LEGACY_PLAINTEXT_FALLBACK', false),
+
+    /*
+    |--------------------------------------------------------------------------
     | Application Debug Mode
     |--------------------------------------------------------------------------
     |

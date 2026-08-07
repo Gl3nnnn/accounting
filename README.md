@@ -1,59 +1,57 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Compass Accounting ERP — books-laravel
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Laravel 12 port of a legacy PHP accounting ERP. Authenticates against the legacy `login`/`login_type` tables, reads from the MySQL `acc` database (imported from the legacy system), and provides modern CRUD, GL posting, financial reports, and master-data management.
 
-## About Laravel
+## Stack
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+- Laravel 12 / PHP 8.2
+- MySQL (`acc` database — legacy data, 236 tables)
+- Tailwind CSS + legacy static assets in `public/`
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## Quick start (development)
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+```bash
+composer install
+cp .env.example .env
+php artisan key:generate
+# point .env at your MySQL `acc` database (or run php artisan migrate:fresh --seed for an empty DB)
+php artisan migrate --force
+php artisan serve --port=8001
+```
 
-## Learning Laravel
+Development test login: `jetus` / `patola123` (passwords are hashed via `auth:hash-legacy-passwords`).
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+## Running tests
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+```bash
+# PHPUnit against MySQL acc_test (required — bare `php artisan test` targets empty sqlite)
+vendor\bin\phpunit.bat -c phpunit.mysql.xml
 
-## Laravel Sponsors
+# Playwright E2E (needs the dev server on 127.0.0.1:8001)
+$env:E2E_USER='jetus'; $env:E2E_PASS='patola123'
+cd e2e && npm install && node master-data.js
+```
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+## Production
 
-### Premium Partners
+See **[DEPLOYMENT.md](DEPLOYMENT.md)** for the full runbook (config, install, cache, web server, backups, rollback).
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+## Security model
 
-## Contributing
+- Routes are gated by `legacy.permission:{flag}` middleware mapping to `login_type` columns (`accounting`, `trading`, `fixed_assets`, `hris`, `scheduling`); admins bypass.
+- Navigation is filtered by the same flags.
+- Login is rate-limited (5 attempts / 15 min); sessions are regenerated on login.
+- Security headers (nosniff, frame, referrer, permissions) applied globally.
+- Training-material uploads are stored under `storage/app` (outside the web root) and served through a secured download route.
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## Project reports
 
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+- [Master Data, Configuration & Administration review](MASTER_DATA_REPORT.md)
+- [Phase 6 confirmed-bug fixes](PHASE6_REPORT.md)
+- [Reporting module](REPORTING_MODULE_REPORT.md)
+- [Migration audit](MIGRATION_AUDIT_REPORT.md)
+- [Feature parity](FEATURE_PARITY.md)
 
 ## License
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+The Laravel framework is open-sourced under the [MIT license](https://opensource.org/licenses/MIT).

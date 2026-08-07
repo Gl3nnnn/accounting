@@ -3,22 +3,56 @@
 namespace App\Http\Controllers;
 
 use App\Models\GlAccount;
-use Illuminate\Database\Query\Exception;
 use Illuminate\Http\Request;
+use App\Support\SortsIndex;
 use Illuminate\Support\Facades\DB;
+use App\Traits\ExportsCsv;
 
 class GlAccountController extends Controller
 {
+    use ExportsCsv;
+
+    /**
+     * Valid GL account type codes.
+     * These match the codes used throughout the application
+     * (FinancialReportService, legacy data, etc.).
+     */
+    public const ACCOUNT_TYPES = [
+        'AC'  => 'Asset - Current',
+        'AL'  => 'Asset - Fixed/Long',
+        'AO'  => 'Asset - Other',
+        'LC'  => 'Liability - Current',
+        'LL'  => 'Liability - Long',
+        'EC'  => 'Equity',
+        'R'   => 'Revenue',
+        'X'   => 'Expense',
+    ];
+
+    /**
+     * Validation rules shared by store and update.
+     */
+    private function rules(): array
+    {
+        return [
+            'code_gl_account' => ['required', 'string', 'max:255'],
+            'title_gl_account' => ['required', 'string', 'max:255'],
+            'gl_account_type' => ['nullable', 'string', 'max:255', 'in:AC,AL,AO,LC,LL,EC,R,X,Asset,Revenue,Expense,Liability,Equity'],
+            'parent_gl_account_id' => ['nullable', 'string', 'max:255'],
+            'dep_gl_account_id' => ['nullable', 'string', 'max:255'],
+            'contra_gl_account_id' => ['nullable', 'string', 'max:255'],
+            'notes' => ['nullable', 'string'],
+            'currency' => ['nullable', 'string', 'max:255'],
+        ];
+    }
+
     public function index(Request $request)
     {
         $query = GlAccount::query();
-
 
         $searchText = $request->input('search_text');
         $field = $request->input('field', 'code_gl_account');
 
         if ($searchText !== null && $searchText !== '') {
-            // Legacy allows field selection; in Laravel we must restrict to known columns.
             $allowedFields = [
                 'code_gl_account',
                 'title_gl_account',
@@ -37,7 +71,15 @@ class GlAccountController extends Controller
             $query->where($field, 'LIKE', '%' . $searchText . '%');
         }
 
-        $rows = $query->orderBy('code_gl_account')->get();
+        SortsIndex::apply($query, $request, [
+            'code_gl_account' => 'code_gl_account',
+            'title_gl_account' => 'title_gl_account',
+            'gl_account_type' => 'gl_account_type',
+            'currency' => 'currency',
+            'last_update' => 'last_update',
+        ], 'last_update');
+
+        $rows = $query->paginate(15)->withQueryString();
 
         return view('gl_accounts.index', [
             'accounts' => $rows,
@@ -46,63 +88,45 @@ class GlAccountController extends Controller
 
     public function create()
     {
-        return view('gl_accounts.create');
+        return view('gl_accounts.create', ['accountTypes' => self::ACCOUNT_TYPES]);
     }
 
-    public function edit(int $id)
+    public function edit(string $id)
     {
         $account = GlAccount::findOrFail($id);
-        return view('gl_accounts.edit', ['account' => $account]);
+        return view('gl_accounts.edit', ['account' => $account, 'accountTypes' => self::ACCOUNT_TYPES]);
     }
 
     public function store(Request $request)
     {
-        $data = $request->all();
+        $validated = $request->validate($this->rules());
 
+        $validated['login_id'] = $request->user()->id ?? null;
 
-        $account = GlAccount::create([
-            'code_gl_account' => $data['code_gl_account'] ?? null,
-            'title_gl_account' => $data['title_gl_account'] ?? null,
-            'gl_account_type' => $data['gl_account_type'] ?? null,
-            'parent_gl_account_id' => $data['parent_gl_account_id'] ?? null,
-            'dep_gl_account_id' => $data['dep_gl_account_id'] ?? null,
-            'contra_gl_account_id' => $data['contra_gl_account_id'] ?? null,
-            'notes' => $data['notes'] ?? null,
-            'currency' => $data['currency'] ?? null,
-            'login_id' => $data['login_id'] ?? null,
-        ]);
+        GlAccount::create($validated);
 
         return redirect('/gl-accounts')->with('success', 'Record saved.');
     }
 
-    public function update(Request $request, int $id)
+    public function update(Request $request, string $id)
     {
         $account = GlAccount::findOrFail($id);
-        $data = $request->all();
 
-        $account->fill([
-            'code_gl_account' => $data['code_gl_account'] ?? $account->code_gl_account,
-            'title_gl_account' => $data['title_gl_account'] ?? $account->title_gl_account,
-            'gl_account_type' => $data['gl_account_type'] ?? $account->gl_account_type,
-            'parent_gl_account_id' => $data['parent_gl_account_id'] ?? $account->parent_gl_account_id,
-            'dep_gl_account_id' => $data['dep_gl_account_id'] ?? $account->dep_gl_account_id,
-            'contra_gl_account_id' => $data['contra_gl_account_id'] ?? $account->contra_gl_account_id,
-            'notes' => $data['notes'] ?? $account->notes,
-            'currency' => $data['currency'] ?? $account->currency,
-            'login_id' => $data['login_id'] ?? $account->login_id,
-        ]);
+        $validated = $request->validate($this->rules());
+
+        $validated['login_id'] = $request->user()->id ?? $account->login_id;
+
+        $account->fill($validated);
 
         $account->save();
 
         return redirect('/gl-accounts')->with('success', 'Record updated.');
     }
 
-    public function destroy(Request $request, int $id)
+    public function destroy(Request $request, string $id)
     {
         $account = GlAccount::findOrFail($id);
 
-        // Legacy delete restrictions + cascade
-        // 1) Related accounts exist (parent/dep/contra) => block
         $relatedCnt = GlAccount::query()
             ->where('parent_gl_account_id', (string)$account->id)
             ->orWhere('dep_gl_account_id', (string)$account->id)
@@ -113,7 +137,6 @@ class GlAccountController extends Controller
             return back()->withErrors(['delete' => 'A related account exists for this account. This record cannot be deleted.']);
         }
 
-        // 2) Referenced in journal_d => block
         $blocked = DB::table('journal_d')
             ->where('deb_gl_account_id', (string)$account->id)
             ->orWhere('cred_gl_account_id', (string)$account->id)
@@ -124,7 +147,6 @@ class GlAccountController extends Controller
         }
 
         DB::transaction(function () use ($account) {
-            // Delete journal headers + details for this account
             DB::table('journal_h')
                 ->whereIn('id', function ($q) use ($account) {
                     $q->select('journal_h_id')
@@ -152,5 +174,10 @@ class GlAccountController extends Controller
 
         return redirect('/gl-accounts')->with('success', 'Record deleted.');
     }
-}
 
+    public function exportCsv()
+    {
+        $rows = GlAccount::orderBy('code_gl_account')->get(['code_gl_account', 'title_gl_account', 'gl_account_type', 'currency', 'notes']);
+        return $this->streamCsv($rows, ['Code', 'Title', 'Type', 'Currency', 'Notes'], 'gl_accounts.csv');
+    }
+}

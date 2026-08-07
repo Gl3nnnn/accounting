@@ -16,6 +16,7 @@ return new class extends Migration {
 
             // Legacy links to gl_account via gl_account_id
             $table->string('gl_account_id')->nullable();
+            $table->string('code_gl_account', 20)->nullable();
 
             // Additional display columns used in legacy search UI
             $table->string('name_bank')->nullable();

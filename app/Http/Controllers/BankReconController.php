@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Models\BankRecon;
 use Illuminate\Http\Request;
+use App\Support\SortsIndex;
 
 class BankReconController extends Controller
 {
@@ -21,7 +22,15 @@ class BankReconController extends Controller
             }
         }
 
-        $rows = $query->orderByDesc('last_update')->limit(100)->get();
+        SortsIndex::apply($query, $request, [
+            'date_stmnt' => 'date_stmnt',
+            'bank_account_id' => 'bank_account_id',
+            'balance_beg' => 'balance_beg',
+            'balance_end' => 'balance_end',
+            'last_update' => 'last_update',
+        ], 'last_update');
+
+        $rows = $query->paginate(15)->withQueryString();
         return view('bank_recon.index', ['recons' => $rows]);
     }
 
@@ -30,7 +39,12 @@ class BankReconController extends Controller
         return view('bank_recon.create');
     }
 
-    public function edit(int $id)
+    public function editRedirect()
+    {
+        return redirect('/bank-recon');
+    }
+
+    public function edit(string $id)
     {
         $recon = BankRecon::findOrFail($id);
         return view('bank_recon.edit', ['recon' => $recon]);
@@ -55,7 +69,7 @@ class BankReconController extends Controller
         return redirect('/bank-recon')->with('success', 'Record saved.');
     }
 
-    public function update(Request $request, int $id)
+    public function update(Request $request, string $id)
     {
         $recon = BankRecon::findOrFail($id);
         $recon->fill([
@@ -76,7 +90,7 @@ class BankReconController extends Controller
         return redirect('/bank-recon')->with('success', 'Record updated.');
     }
 
-    public function destroy(int $id)
+    public function destroy(string $id)
     {
         $recon = BankRecon::findOrFail($id);
         $recon->delete();

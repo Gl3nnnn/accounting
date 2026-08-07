@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Models\BankAccount;
 use Illuminate\Http\Request;
+use App\Support\SortsIndex;
 use Illuminate\Support\Facades\DB;
 
 class BankAccountController extends Controller
@@ -24,7 +25,15 @@ class BankAccountController extends Controller
             $query->where($field, 'LIKE', '%' . $searchText . '%');
         }
 
-        $rows = $query->orderByDesc('last_update')->limit(100)->get();
+        SortsIndex::apply($query, $request, [
+            'bank_acct_no' => 'bank_acct_no',
+            'bank_acct_name' => 'bank_acct_name',
+            'name_bank' => 'name_bank',
+            'bank_address' => 'bank_address',
+            'last_update' => 'last_update',
+        ], 'last_update');
+
+        $rows = $query->paginate(15)->withQueryString();
 
         return view('bank_accounts.index', ['accounts' => $rows]);
     }
@@ -34,13 +43,13 @@ class BankAccountController extends Controller
         return view('bank_accounts.create');
     }
 
-    public function details(int $id)
+    public function details(string $id)
     {
         $account = BankAccount::findOrFail($id);
         return view('bank_accounts.details', ['account' => $account]);
     }
 
-    public function edit(int $id)
+    public function edit(string $id)
     {
         $account = BankAccount::findOrFail($id);
         return view('bank_accounts.edit', ['account' => $account]);
@@ -71,7 +80,7 @@ class BankAccountController extends Controller
         return redirect('/bank-accounts')->with('success', 'Record saved.');
     }
 
-    public function update(Request $request, int $id)
+    public function update(Request $request, string $id)
     {
         $account = BankAccount::findOrFail($id);
         $data = $request->all();
@@ -91,7 +100,7 @@ class BankAccountController extends Controller
         return redirect('/bank-accounts')->with('success', 'Record updated.');
     }
 
-    public function destroy(Request $request, int $id)
+    public function destroy(Request $request, string $id)
     {
         $account = BankAccount::findOrFail($id);
 

@@ -2,16 +2,17 @@
 
 namespace App\Models;
 
-// use Illuminate\Contracts\Auth\MustVerifyEmail;
-use Database\Factories\UserFactory;
+use App\Traits\HasUuid;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
 
 class User extends Authenticatable
 {
-    /** @use HasFactory<UserFactory> */
-    use HasFactory, Notifiable;
+    use HasFactory, Notifiable, HasUuid;
+
+    protected $table = 'login';
+    protected $primaryKey = 'id';
 
     /**
      * The attributes that are mass assignable.
@@ -19,9 +20,15 @@ class User extends Authenticatable
      * @var list<string>
      */
     protected $fillable = [
-        'name',
-        'email',
+        'id',
+        'login_name',
+        'login_pass',
         'password',
+        'is_admin',
+        'login_type_id',
+        'employee_id',
+        'filename',
+        'password_upgraded_at',
     ];
 
     /**
@@ -31,6 +38,7 @@ class User extends Authenticatable
      */
     protected $hidden = [
         'password',
+        'login_pass',
         'remember_token',
     ];
 
@@ -42,8 +50,21 @@ class User extends Authenticatable
     protected function casts(): array
     {
         return [
-            'email_verified_at' => 'datetime',
+            'password_upgraded_at' => 'datetime',
             'password' => 'hashed',
         ];
+    }
+
+    public function loginType()
+    {
+        return $this->belongsTo(LoginType::class, 'login_type_id', 'id');
+    }
+
+    /**
+     * Check if the user is an admin.
+     */
+    public function isAdmin(): bool
+    {
+        return $this->is_admin === 'Y' || ($this->loginType && $this->loginType->is_admin === 'Y');
     }
 }

@@ -1,0 +1,4613 @@
+[
+  {
+    "viewport": "desktop",
+    "page": "dashboard",
+    "url": "/",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1371
+  },
+  {
+    "viewport": "desktop",
+    "page": "statements",
+    "url": "/statements",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 2,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1377
+  },
+  {
+    "viewport": "desktop",
+    "page": "statements",
+    "url": "/statements/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1365
+  },
+  {
+    "viewport": "desktop",
+    "page": "statements",
+    "url": "/statements/5a42eea8-44de-4c06-a3a5-03b851cc5d42/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      },
+      {
+        "type": "warning",
+        "text": "The specified value \"2026-08-22 00:00:00\" does not conform to the required format, \"yyyy-MM-dd\"."
+      },
+      {
+        "type": "warning",
+        "text": "The specified value \"2026-08-13 00:00:00\" does not conform to the required format, \"yyyy-MM-dd\"."
+      },
+      {
+        "type": "warning",
+        "text": "The specified value \"2026-08-25 00:00:00\" does not conform to the required format, \"yyyy-MM-dd\"."
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 6,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1523
+  },
+  {
+    "viewport": "desktop",
+    "page": "statements",
+    "url": "/statements/5a42eea8-44de-4c06-a3a5-03b851cc5d42",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1449
+  },
+  {
+    "viewport": "desktop",
+    "page": "payments",
+    "url": "/payments",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 7,
+          "rows": 20,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1464
+  },
+  {
+    "viewport": "desktop",
+    "page": "payments",
+    "url": "/payments/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1487
+  },
+  {
+    "viewport": "desktop",
+    "page": "payments",
+    "url": "/payments/000070d8-e2c0-11eb-9a06-484d7eeed72b/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1453
+  },
+  {
+    "viewport": "desktop",
+    "page": "payments",
+    "url": "/payments/000070d8-e2c0-11eb-9a06-484d7eeed72b",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 4,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1426
+  },
+  {
+    "viewport": "desktop",
+    "page": "ar-receipts",
+    "url": "/ar-receipts",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 7,
+          "rows": 2,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1427
+  },
+  {
+    "viewport": "desktop",
+    "page": "ar-receipts",
+    "url": "/ar-receipts/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1423
+  },
+  {
+    "viewport": "desktop",
+    "page": "ar-receipts",
+    "url": "/ar-receipts/818a836c-c736-4c2e-9fa6-ef8058fa6e4a/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 4,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1459
+  },
+  {
+    "viewport": "desktop",
+    "page": "ar-receipts",
+    "url": "/ar-receipts/818a836c-c736-4c2e-9fa6-ef8058fa6e4a/details",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 3,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1452
+  },
+  {
+    "viewport": "desktop",
+    "page": "acknowledgement-receipts",
+    "url": "/acknowledgement-receipts",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 6,
+          "rows": 2,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1465
+  },
+  {
+    "viewport": "desktop",
+    "page": "acknowledgement-receipts",
+    "url": "/acknowledgement-receipts/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1479
+  },
+  {
+    "viewport": "desktop",
+    "page": "acknowledgement-receipts",
+    "url": "/acknowledgement-receipts/9fc65436-2ba3-4ae3-8c89-3ec66875bbb0/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1431
+  },
+  {
+    "viewport": "desktop",
+    "page": "acknowledgement-receipts",
+    "url": "/acknowledgement-receipts/9fc65436-2ba3-4ae3-8c89-3ec66875bbb0",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1440
+  },
+  {
+    "viewport": "desktop",
+    "page": "supplier-invoices",
+    "url": "/supplier-invoices",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 6,
+          "rows": 5,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1542
+  },
+  {
+    "viewport": "desktop",
+    "page": "supplier-invoices",
+    "url": "/supplier-invoices/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1577
+  },
+  {
+    "viewport": "desktop",
+    "page": "supplier-invoices",
+    "url": "/supplier-invoices/6a3baa38-8bf9-4f82-844a-97c571bd2113/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1571
+  },
+  {
+    "viewport": "desktop",
+    "page": "supplier-invoices",
+    "url": "/supplier-invoices/6a3baa38-8bf9-4f82-844a-97c571bd2113/details",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 4,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1469
+  },
+  {
+    "viewport": "desktop",
+    "page": "purchase-requisitions",
+    "url": "/purchase-requisitions",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 6,
+          "rows": 20,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1567
+  },
+  {
+    "viewport": "desktop",
+    "page": "purchase-requisitions",
+    "url": "/purchase-requisitions/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1434
+  },
+  {
+    "viewport": "desktop",
+    "page": "purchase-requisitions",
+    "url": "/purchase-requisitions/0013e4b1-e134-11e5-9f42-3860778b3b67/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1601
+  },
+  {
+    "viewport": "desktop",
+    "page": "purchase-requisitions",
+    "url": "/purchase-requisitions/0013e4b1-e134-11e5-9f42-3860778b3b67",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 4,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1457
+  },
+  {
+    "viewport": "desktop",
+    "page": "purchase-orders",
+    "url": "/purchase-orders",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 6,
+          "rows": 4,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1524
+  },
+  {
+    "viewport": "desktop",
+    "page": "purchase-orders",
+    "url": "/purchase-orders/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1446
+  },
+  {
+    "viewport": "desktop",
+    "page": "purchase-orders",
+    "url": "/purchase-orders/3f23c6ee-2e53-4f57-b302-5bc4285e00cc/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 4,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1570
+  },
+  {
+    "viewport": "desktop",
+    "page": "purchase-orders",
+    "url": "/purchase-orders/3f23c6ee-2e53-4f57-b302-5bc4285e00cc/details",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 3,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1450
+  },
+  {
+    "viewport": "desktop",
+    "page": "cvouchers",
+    "url": "/cvouchers",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 6,
+          "rows": 20,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1500
+  },
+  {
+    "viewport": "desktop",
+    "page": "cvouchers",
+    "url": "/cvouchers/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1429
+  },
+  {
+    "viewport": "desktop",
+    "page": "cvouchers",
+    "url": "/cvouchers/63e2ef77-b910-461e-84e4-96f1d8855196/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1474
+  },
+  {
+    "viewport": "desktop",
+    "page": "cvouchers",
+    "url": "/cvouchers/63e2ef77-b910-461e-84e4-96f1d8855196",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 4,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1515
+  },
+  {
+    "viewport": "desktop",
+    "page": "stock-requisitions",
+    "url": "/stock-requisitions",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 2,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1434
+  },
+  {
+    "viewport": "desktop",
+    "page": "stock-requisitions",
+    "url": "/stock-requisitions/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1396
+  },
+  {
+    "viewport": "desktop",
+    "page": "stock-requisitions",
+    "url": "/stock-requisitions/437b69f1-12f4-4b9d-b752-8cc8e4cc257d/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1596
+  },
+  {
+    "viewport": "desktop",
+    "page": "stock-requisitions",
+    "url": "/stock-requisitions/437b69f1-12f4-4b9d-b752-8cc8e4cc257d/details",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 4,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1484
+  },
+  {
+    "viewport": "desktop",
+    "page": "stock-issuances",
+    "url": "/stock-issuances",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 6,
+          "rows": 2,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1408
+  },
+  {
+    "viewport": "desktop",
+    "page": "stock-issuances",
+    "url": "/stock-issuances/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1482
+  },
+  {
+    "viewport": "desktop",
+    "page": "stock-issuances",
+    "url": "/stock-issuances/6d24d5c8-05ff-46b2-ab32-0d5424c06846/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 6,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1693
+  },
+  {
+    "viewport": "desktop",
+    "page": "stock-issuances",
+    "url": "/stock-issuances/6d24d5c8-05ff-46b2-ab32-0d5424c06846/details",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1471
+  },
+  {
+    "viewport": "desktop",
+    "page": "beginning-inventory",
+    "url": "/beginning-inventory",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1410
+  },
+  {
+    "viewport": "desktop",
+    "page": "journal-h",
+    "url": "/journal-h",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 4,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1348
+  },
+  {
+    "viewport": "desktop",
+    "page": "journal-h",
+    "url": "/journal-h/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1390
+  },
+  {
+    "viewport": "desktop",
+    "page": "journal-h",
+    "url": "/journal-h/031b4856-f571-4ea3-81e1-0be72f20089f/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 6,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1440
+  },
+  {
+    "viewport": "desktop",
+    "page": "journal-h",
+    "url": "/journal-h/031b4856-f571-4ea3-81e1-0be72f20089f/details",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1517
+  },
+  {
+    "viewport": "desktop",
+    "page": "reports-general-ledger",
+    "url": "/reports/general-ledger",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [
+        {
+          "cols": 4,
+          "rows": 2,
+          "wrapped": true
+        },
+        {
+          "cols": 4,
+          "rows": 2,
+          "wrapped": true
+        },
+        {
+          "cols": 4,
+          "rows": 3,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1446
+  },
+  {
+    "viewport": "desktop",
+    "page": "reports-index",
+    "url": "/reports",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1391
+  },
+  {
+    "viewport": "desktop",
+    "page": "posting",
+    "url": "/posting",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 1440,
+      "viewportWidth": 1440,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1464
+  },
+  {
+    "viewport": "tablet",
+    "page": "dashboard",
+    "url": "/",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1336
+  },
+  {
+    "viewport": "tablet",
+    "page": "statements",
+    "url": "/statements",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 2,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1437
+  },
+  {
+    "viewport": "tablet",
+    "page": "statements",
+    "url": "/statements/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1335
+  },
+  {
+    "viewport": "tablet",
+    "page": "statements",
+    "url": "/statements/5a42eea8-44de-4c06-a3a5-03b851cc5d42/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      },
+      {
+        "type": "warning",
+        "text": "The specified value \"2026-08-22 00:00:00\" does not conform to the required format, \"yyyy-MM-dd\"."
+      },
+      {
+        "type": "warning",
+        "text": "The specified value \"2026-08-13 00:00:00\" does not conform to the required format, \"yyyy-MM-dd\"."
+      },
+      {
+        "type": "warning",
+        "text": "The specified value \"2026-08-25 00:00:00\" does not conform to the required format, \"yyyy-MM-dd\"."
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 6,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1414
+  },
+  {
+    "viewport": "tablet",
+    "page": "statements",
+    "url": "/statements/5a42eea8-44de-4c06-a3a5-03b851cc5d42",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1340
+  },
+  {
+    "viewport": "tablet",
+    "page": "payments",
+    "url": "/payments",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 7,
+          "rows": 20,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1430
+  },
+  {
+    "viewport": "tablet",
+    "page": "payments",
+    "url": "/payments/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1384
+  },
+  {
+    "viewport": "tablet",
+    "page": "payments",
+    "url": "/payments/000070d8-e2c0-11eb-9a06-484d7eeed72b/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1385
+  },
+  {
+    "viewport": "tablet",
+    "page": "payments",
+    "url": "/payments/000070d8-e2c0-11eb-9a06-484d7eeed72b",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 4,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1359
+  },
+  {
+    "viewport": "tablet",
+    "page": "ar-receipts",
+    "url": "/ar-receipts",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 7,
+          "rows": 2,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1354
+  },
+  {
+    "viewport": "tablet",
+    "page": "ar-receipts",
+    "url": "/ar-receipts/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1351
+  },
+  {
+    "viewport": "tablet",
+    "page": "ar-receipts",
+    "url": "/ar-receipts/818a836c-c736-4c2e-9fa6-ef8058fa6e4a/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 4,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1383
+  },
+  {
+    "viewport": "tablet",
+    "page": "ar-receipts",
+    "url": "/ar-receipts/818a836c-c736-4c2e-9fa6-ef8058fa6e4a/details",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 3,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1345
+  },
+  {
+    "viewport": "tablet",
+    "page": "acknowledgement-receipts",
+    "url": "/acknowledgement-receipts",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 6,
+          "rows": 2,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1369
+  },
+  {
+    "viewport": "tablet",
+    "page": "acknowledgement-receipts",
+    "url": "/acknowledgement-receipts/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1389
+  },
+  {
+    "viewport": "tablet",
+    "page": "acknowledgement-receipts",
+    "url": "/acknowledgement-receipts/9fc65436-2ba3-4ae3-8c89-3ec66875bbb0/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1358
+  },
+  {
+    "viewport": "tablet",
+    "page": "acknowledgement-receipts",
+    "url": "/acknowledgement-receipts/9fc65436-2ba3-4ae3-8c89-3ec66875bbb0",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1339
+  },
+  {
+    "viewport": "tablet",
+    "page": "supplier-invoices",
+    "url": "/supplier-invoices",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 6,
+          "rows": 5,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1454
+  },
+  {
+    "viewport": "tablet",
+    "page": "supplier-invoices",
+    "url": "/supplier-invoices/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1434
+  },
+  {
+    "viewport": "tablet",
+    "page": "supplier-invoices",
+    "url": "/supplier-invoices/6a3baa38-8bf9-4f82-844a-97c571bd2113/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1523
+  },
+  {
+    "viewport": "tablet",
+    "page": "supplier-invoices",
+    "url": "/supplier-invoices/6a3baa38-8bf9-4f82-844a-97c571bd2113/details",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 4,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1436
+  },
+  {
+    "viewport": "tablet",
+    "page": "purchase-requisitions",
+    "url": "/purchase-requisitions",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 6,
+          "rows": 20,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1402
+  },
+  {
+    "viewport": "tablet",
+    "page": "purchase-requisitions",
+    "url": "/purchase-requisitions/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1400
+  },
+  {
+    "viewport": "tablet",
+    "page": "purchase-requisitions",
+    "url": "/purchase-requisitions/0013e4b1-e134-11e5-9f42-3860778b3b67/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1483
+  },
+  {
+    "viewport": "tablet",
+    "page": "purchase-requisitions",
+    "url": "/purchase-requisitions/0013e4b1-e134-11e5-9f42-3860778b3b67",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 4,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1356
+  },
+  {
+    "viewport": "tablet",
+    "page": "purchase-orders",
+    "url": "/purchase-orders",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 6,
+          "rows": 4,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1352
+  },
+  {
+    "viewport": "tablet",
+    "page": "purchase-orders",
+    "url": "/purchase-orders/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1369
+  },
+  {
+    "viewport": "tablet",
+    "page": "purchase-orders",
+    "url": "/purchase-orders/3f23c6ee-2e53-4f57-b302-5bc4285e00cc/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 4,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1477
+  },
+  {
+    "viewport": "tablet",
+    "page": "purchase-orders",
+    "url": "/purchase-orders/3f23c6ee-2e53-4f57-b302-5bc4285e00cc/details",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 3,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1377
+  },
+  {
+    "viewport": "tablet",
+    "page": "cvouchers",
+    "url": "/cvouchers",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 6,
+          "rows": 20,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1450
+  },
+  {
+    "viewport": "tablet",
+    "page": "cvouchers",
+    "url": "/cvouchers/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1457
+  },
+  {
+    "viewport": "tablet",
+    "page": "cvouchers",
+    "url": "/cvouchers/63e2ef77-b910-461e-84e4-96f1d8855196/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1478
+  },
+  {
+    "viewport": "tablet",
+    "page": "cvouchers",
+    "url": "/cvouchers/63e2ef77-b910-461e-84e4-96f1d8855196",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 4,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1354
+  },
+  {
+    "viewport": "tablet",
+    "page": "stock-requisitions",
+    "url": "/stock-requisitions",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 2,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1360
+  },
+  {
+    "viewport": "tablet",
+    "page": "stock-requisitions",
+    "url": "/stock-requisitions/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1348
+  },
+  {
+    "viewport": "tablet",
+    "page": "stock-requisitions",
+    "url": "/stock-requisitions/437b69f1-12f4-4b9d-b752-8cc8e4cc257d/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1490
+  },
+  {
+    "viewport": "tablet",
+    "page": "stock-requisitions",
+    "url": "/stock-requisitions/437b69f1-12f4-4b9d-b752-8cc8e4cc257d/details",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 4,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1382
+  },
+  {
+    "viewport": "tablet",
+    "page": "stock-issuances",
+    "url": "/stock-issuances",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 6,
+          "rows": 2,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1368
+  },
+  {
+    "viewport": "tablet",
+    "page": "stock-issuances",
+    "url": "/stock-issuances/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1387
+  },
+  {
+    "viewport": "tablet",
+    "page": "stock-issuances",
+    "url": "/stock-issuances/6d24d5c8-05ff-46b2-ab32-0d5424c06846/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 6,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1447
+  },
+  {
+    "viewport": "tablet",
+    "page": "stock-issuances",
+    "url": "/stock-issuances/6d24d5c8-05ff-46b2-ab32-0d5424c06846/details",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1337
+  },
+  {
+    "viewport": "tablet",
+    "page": "beginning-inventory",
+    "url": "/beginning-inventory",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1400
+  },
+  {
+    "viewport": "tablet",
+    "page": "journal-h",
+    "url": "/journal-h",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 4,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1404
+  },
+  {
+    "viewport": "tablet",
+    "page": "journal-h",
+    "url": "/journal-h/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1362
+  },
+  {
+    "viewport": "tablet",
+    "page": "journal-h",
+    "url": "/journal-h/031b4856-f571-4ea3-81e1-0be72f20089f/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 6,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1372
+  },
+  {
+    "viewport": "tablet",
+    "page": "journal-h",
+    "url": "/journal-h/031b4856-f571-4ea3-81e1-0be72f20089f/details",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1398
+  },
+  {
+    "viewport": "tablet",
+    "page": "reports-general-ledger",
+    "url": "/reports/general-ledger",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [
+        {
+          "cols": 4,
+          "rows": 2,
+          "wrapped": true
+        },
+        {
+          "cols": 4,
+          "rows": 2,
+          "wrapped": true
+        },
+        {
+          "cols": 4,
+          "rows": 3,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1441
+  },
+  {
+    "viewport": "tablet",
+    "page": "reports-index",
+    "url": "/reports",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1424
+  },
+  {
+    "viewport": "tablet",
+    "page": "posting",
+    "url": "/posting",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 768,
+      "viewportWidth": 768,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1374
+  },
+  {
+    "viewport": "mobile",
+    "page": "dashboard",
+    "url": "/",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1346
+  },
+  {
+    "viewport": "mobile",
+    "page": "statements",
+    "url": "/statements",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 2,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1367
+  },
+  {
+    "viewport": "mobile",
+    "page": "statements",
+    "url": "/statements/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1543
+  },
+  {
+    "viewport": "mobile",
+    "page": "statements",
+    "url": "/statements/5a42eea8-44de-4c06-a3a5-03b851cc5d42/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      },
+      {
+        "type": "warning",
+        "text": "The specified value \"2026-08-22 00:00:00\" does not conform to the required format, \"yyyy-MM-dd\"."
+      },
+      {
+        "type": "warning",
+        "text": "The specified value \"2026-08-13 00:00:00\" does not conform to the required format, \"yyyy-MM-dd\"."
+      },
+      {
+        "type": "warning",
+        "text": "The specified value \"2026-08-25 00:00:00\" does not conform to the required format, \"yyyy-MM-dd\"."
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 6,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1408
+  },
+  {
+    "viewport": "mobile",
+    "page": "statements",
+    "url": "/statements/5a42eea8-44de-4c06-a3a5-03b851cc5d42",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1358
+  },
+  {
+    "viewport": "mobile",
+    "page": "payments",
+    "url": "/payments",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 7,
+          "rows": 20,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1506
+  },
+  {
+    "viewport": "mobile",
+    "page": "payments",
+    "url": "/payments/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1378
+  },
+  {
+    "viewport": "mobile",
+    "page": "payments",
+    "url": "/payments/000070d8-e2c0-11eb-9a06-484d7eeed72b/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1355
+  },
+  {
+    "viewport": "mobile",
+    "page": "payments",
+    "url": "/payments/000070d8-e2c0-11eb-9a06-484d7eeed72b",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 4,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1365
+  },
+  {
+    "viewport": "mobile",
+    "page": "ar-receipts",
+    "url": "/ar-receipts",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 7,
+          "rows": 2,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1412
+  },
+  {
+    "viewport": "mobile",
+    "page": "ar-receipts",
+    "url": "/ar-receipts/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1343
+  },
+  {
+    "viewport": "mobile",
+    "page": "ar-receipts",
+    "url": "/ar-receipts/818a836c-c736-4c2e-9fa6-ef8058fa6e4a/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 4,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1369
+  },
+  {
+    "viewport": "mobile",
+    "page": "ar-receipts",
+    "url": "/ar-receipts/818a836c-c736-4c2e-9fa6-ef8058fa6e4a/details",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 3,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1341
+  },
+  {
+    "viewport": "mobile",
+    "page": "acknowledgement-receipts",
+    "url": "/acknowledgement-receipts",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 6,
+          "rows": 2,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1414
+  },
+  {
+    "viewport": "mobile",
+    "page": "acknowledgement-receipts",
+    "url": "/acknowledgement-receipts/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1370
+  },
+  {
+    "viewport": "mobile",
+    "page": "acknowledgement-receipts",
+    "url": "/acknowledgement-receipts/9fc65436-2ba3-4ae3-8c89-3ec66875bbb0/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1400
+  },
+  {
+    "viewport": "mobile",
+    "page": "acknowledgement-receipts",
+    "url": "/acknowledgement-receipts/9fc65436-2ba3-4ae3-8c89-3ec66875bbb0",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1323
+  },
+  {
+    "viewport": "mobile",
+    "page": "supplier-invoices",
+    "url": "/supplier-invoices",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 6,
+          "rows": 5,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1505
+  },
+  {
+    "viewport": "mobile",
+    "page": "supplier-invoices",
+    "url": "/supplier-invoices/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1394
+  },
+  {
+    "viewport": "mobile",
+    "page": "supplier-invoices",
+    "url": "/supplier-invoices/6a3baa38-8bf9-4f82-844a-97c571bd2113/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1485
+  },
+  {
+    "viewport": "mobile",
+    "page": "supplier-invoices",
+    "url": "/supplier-invoices/6a3baa38-8bf9-4f82-844a-97c571bd2113/details",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 4,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1359
+  },
+  {
+    "viewport": "mobile",
+    "page": "purchase-requisitions",
+    "url": "/purchase-requisitions",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 6,
+          "rows": 20,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1495
+  },
+  {
+    "viewport": "mobile",
+    "page": "purchase-requisitions",
+    "url": "/purchase-requisitions/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1353
+  },
+  {
+    "viewport": "mobile",
+    "page": "purchase-requisitions",
+    "url": "/purchase-requisitions/0013e4b1-e134-11e5-9f42-3860778b3b67/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1473
+  },
+  {
+    "viewport": "mobile",
+    "page": "purchase-requisitions",
+    "url": "/purchase-requisitions/0013e4b1-e134-11e5-9f42-3860778b3b67",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 4,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1376
+  },
+  {
+    "viewport": "mobile",
+    "page": "purchase-orders",
+    "url": "/purchase-orders",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 6,
+          "rows": 4,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1414
+  },
+  {
+    "viewport": "mobile",
+    "page": "purchase-orders",
+    "url": "/purchase-orders/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1365
+  },
+  {
+    "viewport": "mobile",
+    "page": "purchase-orders",
+    "url": "/purchase-orders/3f23c6ee-2e53-4f57-b302-5bc4285e00cc/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 4,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1466
+  },
+  {
+    "viewport": "mobile",
+    "page": "purchase-orders",
+    "url": "/purchase-orders/3f23c6ee-2e53-4f57-b302-5bc4285e00cc/details",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 3,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1380
+  },
+  {
+    "viewport": "mobile",
+    "page": "cvouchers",
+    "url": "/cvouchers",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 6,
+          "rows": 20,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1383
+  },
+  {
+    "viewport": "mobile",
+    "page": "cvouchers",
+    "url": "/cvouchers/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1368
+  },
+  {
+    "viewport": "mobile",
+    "page": "cvouchers",
+    "url": "/cvouchers/63e2ef77-b910-461e-84e4-96f1d8855196/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1380
+  },
+  {
+    "viewport": "mobile",
+    "page": "cvouchers",
+    "url": "/cvouchers/63e2ef77-b910-461e-84e4-96f1d8855196",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 4,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1403
+  },
+  {
+    "viewport": "mobile",
+    "page": "stock-requisitions",
+    "url": "/stock-requisitions",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 2,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1386
+  },
+  {
+    "viewport": "mobile",
+    "page": "stock-requisitions",
+    "url": "/stock-requisitions/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1352
+  },
+  {
+    "viewport": "mobile",
+    "page": "stock-requisitions",
+    "url": "/stock-requisitions/437b69f1-12f4-4b9d-b752-8cc8e4cc257d/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1507
+  },
+  {
+    "viewport": "mobile",
+    "page": "stock-requisitions",
+    "url": "/stock-requisitions/437b69f1-12f4-4b9d-b752-8cc8e4cc257d/details",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 4,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1382
+  },
+  {
+    "viewport": "mobile",
+    "page": "stock-issuances",
+    "url": "/stock-issuances",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 6,
+          "rows": 2,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1356
+  },
+  {
+    "viewport": "mobile",
+    "page": "stock-issuances",
+    "url": "/stock-issuances/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1372
+  },
+  {
+    "viewport": "mobile",
+    "page": "stock-issuances",
+    "url": "/stock-issuances/6d24d5c8-05ff-46b2-ab32-0d5424c06846/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 6,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1432
+  },
+  {
+    "viewport": "mobile",
+    "page": "stock-issuances",
+    "url": "/stock-issuances/6d24d5c8-05ff-46b2-ab32-0d5424c06846/details",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1420
+  },
+  {
+    "viewport": "mobile",
+    "page": "beginning-inventory",
+    "url": "/beginning-inventory",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1494
+  },
+  {
+    "viewport": "mobile",
+    "page": "journal-h",
+    "url": "/journal-h",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 4,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1341
+  },
+  {
+    "viewport": "mobile",
+    "page": "journal-h",
+    "url": "/journal-h/create",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1351
+  },
+  {
+    "viewport": "mobile",
+    "page": "journal-h",
+    "url": "/journal-h/031b4856-f571-4ea3-81e1-0be72f20089f/edit",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 6,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1466
+  },
+  {
+    "viewport": "mobile",
+    "page": "journal-h",
+    "url": "/journal-h/031b4856-f571-4ea3-81e1-0be72f20089f/details",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 5,
+          "rows": 1,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": true,
+      "mainContentExists": true
+    },
+    "loadMs": 1355
+  },
+  {
+    "viewport": "mobile",
+    "page": "reports-general-ledger",
+    "url": "/reports/general-ledger",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [
+        {
+          "cols": 4,
+          "rows": 2,
+          "wrapped": true
+        },
+        {
+          "cols": 4,
+          "rows": 2,
+          "wrapped": true
+        },
+        {
+          "cols": 4,
+          "rows": 3,
+          "wrapped": true
+        }
+      ],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1378
+  },
+  {
+    "viewport": "mobile",
+    "page": "reports-index",
+    "url": "/reports",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1344
+  },
+  {
+    "viewport": "mobile",
+    "page": "posting",
+    "url": "/posting",
+    "httpStatus": 200,
+    "httpErrors": [],
+    "http4xx": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "consoleWarnings": [
+      {
+        "type": "warning",
+        "text": "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+      }
+    ],
+    "pageErrors": [],
+    "layout": {
+      "horizontalOverflow": false,
+      "bodyScrollWidth": 390,
+      "viewportWidth": 390,
+      "tables": [],
+      "hasNav": true,
+      "hasFlash": false,
+      "mainContentExists": true
+    },
+    "loadMs": 1424
+  }
+]
