@@ -501,6 +501,19 @@
                 width: 100% !important;
                 max-width: 100% !important;
                 margin: 0 !important;
+                backdrop-filter: none !important;
+                -webkit-backdrop-filter: none !important;
+            }
+            /* Break the scroll-container chain (html/body/wrapper/main all use
+               overflow-y-auto + height constraints on screen) so printed content
+               paginates across pages instead of being clipped to one page. */
+            html, body,
+            #wrapper, #container, #main-column, #main-content {
+                display: block !important;
+                height: auto !important;
+                min-height: 0 !important;
+                max-height: none !important;
+                overflow: visible !important;
             }
             .erp-shell::before {
                 display: none !important;
